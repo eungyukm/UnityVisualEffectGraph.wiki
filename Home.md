@@ -1,3 +1,3 @@
 목차
 ==========     
-01. 
+01. Visual Effect Graph Setting
