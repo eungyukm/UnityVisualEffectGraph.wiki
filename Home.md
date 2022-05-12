@@ -7,4 +7,5 @@
 05. Smoke VFX Shader
 06. Smoke Blender Modeling
 07. Smoke_VFX
+08. Holographic Map
 09. Holographic Projector Line
