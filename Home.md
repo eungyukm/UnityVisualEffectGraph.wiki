@@ -9,3 +9,4 @@
 07. Smoke_VFX
 08. Holographic Map
 09. Holographic Projector Line
+10. Fire VFX
