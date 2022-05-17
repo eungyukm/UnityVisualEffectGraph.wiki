@@ -10,3 +10,4 @@
 08. Holographic Map
 09. Holographic Projector Line
 10. Fire VFX
+11. Weapon Shader
